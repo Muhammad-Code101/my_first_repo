@@ -1,2 +1,1 @@
-My first Git project
-I am learning with Claude
+Hey there! I am new to Git
